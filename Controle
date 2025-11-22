@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Site para Hospedagem no GitHub</title>
+<style>
+/* Estilos CSS incorporados */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f8f8;
+  color: #333;
+}
+header {
+  background-color: #004080;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+nav {
+  background: #0066cc;
+  padding: 0.5rem;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 0.75rem;
+}
+main {
+  padding: 1rem;
+  max-width: 800px;
+  margin: auto;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+footer {
+  background-color: #004080;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Bem-vindo ao Meu Site Hospedado no GitHub</h1>
+</header>
+<nav>
+  <a href="#inicio">Início</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#contato">Contato</a>
+</nav>
+<main>
+  <section id="inicio">
+    <h2>Início</h2>
+    <p>Este é o conteúdo inicial do site, pronto para ser hospedado no GitHub Pages.</p>
+  </section>
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Informações sobre o site e sua finalidade.</p>
+  </section>
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Formas de contato e links úteis.</p>
+  </section>
+</main>
+<footer>
+  <p>© 2025 Meu Site. Todos os direitos reservados.</p>
+</footer>
+<script>
+// Scripts JavaScript incorporados (se houver)
+console.log("Site hospedado no GitHub pronto.");
+</script>
+</body>
+</html>
